@@ -1,8 +1,5 @@
 # Shacdn UI
 
-[English](#start) · [ภาษาไทย](README.th.md) · [Quickstart](Quickstart.lua) · [Full example](Shacdn%20Example.lua) · [Source](src/init.lua)
-
-Build Roblox interfaces in Luau. Start with a window, add controls to a section, then bind their values to your application.
 
 | Guide | What you can build |
 | --- | --- |
